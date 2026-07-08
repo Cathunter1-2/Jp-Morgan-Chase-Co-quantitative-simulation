@@ -31,10 +31,10 @@ The project is broken down into four distinct tasks:
 ## How to Run the Code
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Cathunter1-2/Jp-Morgan-Chase-Co-quantitative-simulation.git](https://github.com/Cathunter1-2/Jp-Morgan-Chase-Co-quantitative-simulation.git)```
+   git clone [https://github.com/Cathunter1-2/Jp-Morgan-Chase-Co-quantitative-simulation.git](https://github.com/Cathunter1-2/Jp-Morgan-Chase-Co-quantitative-simulation.git)
 2. Ensure you have necessary libraries installed:
    ```bash
-   pip install pandas numpy ```
+   pip install pandas numpy 
 3. Run the individual Python scripts to view the analysis
 
 Thank you to J.P. Morgan Chase & Co. and Forage for providing this job simulation.
